@@ -199,6 +199,72 @@ body {
   display: block;
   margin-top: 80px;
 }
+.tech {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 48px 20px;
+  margin-top: 150px;
+}
+
+.tech h2 {
+  text-align: center;
+  font-size: 38px;
+  font-weight: 500;
+  color: #202438;
+  margin-bottom: 32px;
+}
+
+.tech-box {
+    width: 96%;
+    height: 400px;
+  background-color: #ebf2f6;
+  border-radius: 36px;
+  padding: 36px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 36px;
+}
+
+.tech-img img {
+  max-width: 440px;
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.tech-right {
+  max-width: 560px;
+}
+
+.tech-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.tag {
+  color: #ffffff;
+  font-size: 16px;
+  padding: 13px 22px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.t-python { background-color: #4b8df8; }
+.t-net    { background-color: #f9a84d; }
+.t-db     { background-color: #ff6b4a; }
+.t-web    { background-color: #48c774; }
+.t-test   { background-color: #49b6ff; }
+.t-docker { background-color: #4f78b8; }
+.t-git    { background-color: #a48df8; }
+
+.tech-note {
+  font-size: 20px;
+  line-height: 1.35;
+  color: #202438;
+}
 
 
 

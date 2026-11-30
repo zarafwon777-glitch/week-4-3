@@ -265,6 +265,47 @@ body {
   line-height: 1.35;
   color: #202438;
 }
+.h3 {
+  width: 400px;
+  margin: auto;
+  margin-top: 150px;
+}
+
+.fo1 {
+  width: 230px;
+  background-color: #EAF2F5;
+  border-radius: 30px;
+  text-align: center;
+  padding: 0px 20px;
+}
+
+.dv1 {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1150px;
+  margin: auto;
+  flex-wrap: wrap;
+  gap: 15px;
+  align-items: center;
+}
+
+.dv2 {
+  display: flex;
+  max-width: 900px;
+  margin: auto;
+  gap: 20px;
+}
+
+.dv3 {
+  display: flex;
+  gap: 20px;
+}
+
+.dv4 {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
 
 
 
@@ -357,5 +398,53 @@ body {
 
   .hero-image img {
     max-width: 340px;
+  }
+  .h3 {
+    width: 100%;
+  }
+
+  .dv1 {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    padding: 0 10px;
+  }
+
+  .dv4 {
+    display: contents;
+  }
+
+  .dv2 {
+    display: contents;
+  }
+
+  .dv3 {
+    display: contents;
+  }
+
+  .fo1 {
+    width: 47%;
+    padding: 0 10px;
+  }
+
+  .dv4:nth-of-type(1) .fo1:nth-of-type(1) { order: 1; }
+  .dv2 .dv3 .fo1:nth-of-type(1)            { order: 2; }
+  .dv4:nth-of-type(2) .fo1:nth-of-type(1) { order: 3; }
+  .dv4:nth-of-type(2) .fo1:nth-of-type(2) { order: 4; }
+  .dv4:nth-of-type(1) .fo1:nth-of-type(2) { order: 5; }
+  .dv2 .dv3 .fo1:nth-of-type(2)            { order: 6; }
+
+  .fo2 {
+    order: 7;
+    width: 96%;
+  }
+
+  .fo3 {
+    display: flex;
+    align-items: center;
+    text-align: start;
+    gap: 10px;
+    padding: 0px 20px;
   }
 }

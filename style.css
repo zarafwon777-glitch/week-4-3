@@ -306,7 +306,97 @@ body {
   align-items: center;
   gap: 22px;
 }
+.h4 {
+  text-align: center;
+}
 
+.h5 {
+  width: 650px;
+  text-align: center;
+  margin: auto;
+  color: #4f5665;
+  line-height: 1.5;
+}
+
+.dv7 {
+  background-image: url(./photo_2026-11-28_20-44-18.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.dv5 {
+  max-width: 1150px;
+  margin: auto;
+  text-align: center;
+  position: relative;
+}
+
+.img5 {
+  max-width: 100%;
+  height: auto;
+  display: inline-block;
+}
+
+.dv6 {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  margin-top: -45px;
+  margin-left: -65px;
+  text-align: center;
+  color: white;
+}
+
+.h6 {
+  font-size: 77px;
+  color: #38BFF2;
+}
+
+.dv8 {
+  width: 300px;
+  border-right: 2px solid #ebebeb;
+  padding: 0px 30px;
+}
+
+.dv9 {
+  border: none;
+}
+
+.dc1 {
+  display: flex;
+  align-items: stretch;
+  max-width: 1150px;
+  margin: auto;
+  padding: 35px 15px;
+  border-radius: 40px;
+  justify-content: space-between;
+  background-color: #ffffff;
+  border: 2px solid rgb(241, 241, 241);
+}
+
+.dc2 {
+  width: 450px;
+  border-radius: 100px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background-color: #ffffff;
+  border: 2px solid rgb(231, 241, 241);
+  padding: 10px 20px;
+}
+
+.btn4 {
+  background-color: #F15525;
+  border: none;
+  padding: 15px 40px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+  border-radius: 50px;
+  white-space: nowrap;
+}
 
 
 
@@ -446,5 +536,61 @@ body {
     text-align: start;
     gap: 10px;
     padding: 0px 20px;
+  }
+  .h4 {
+    width: 90%;
+    margin: auto;
+    text-align: center;
+  }
+
+  .h5 {
+    width: 92%;
+  }
+
+  .img5 {
+    width: 100%;
+  }
+
+  .dv6 {
+    top: 48%;
+    left: 50%;
+    margin-top: -36px;
+    margin-left: -58px;
+  }
+
+  .dc1 {
+    flex-direction: column;
+    width: 92%;
+    padding: 15px 20px;
+    border-radius: 30px;
+  }
+
+  .dv8 {
+    width: 100%;
+    border-right: none;
+    padding: 25px 0px;
+    border-bottom: 2px solid rgb(241, 241, 241);
+  }
+
+  .dv9 {
+    border-bottom: none;
+  }
+
+  .dc2 {
+    flex-direction: column;
+    width: 92%;
+    border-radius: 35px;
+    text-align: center;
+    padding: 20px 16px;
+  }
+
+  .btn4 {
+    background-color: #F15525;
+    border: none;
+    padding: 18px 45px;
+    justify-content: center;
+    width: 100%;
+    color: white;
+    border-radius: 50px;
   }
 }

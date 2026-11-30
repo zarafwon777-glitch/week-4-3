@@ -319,7 +319,7 @@ body {
 }
 
 .dv7 {
-  background-image: url(./photo_2026-11-28_20-44-18.jpg);
+  background-image: url(./azzz.jpg);
   background-repeat: no-repeat;
   background-size: cover;
 }
@@ -397,6 +397,35 @@ body {
   border-radius: 50px;
   white-space: nowrap;
 }
+.img6 {
+  background-color: #EAF2F5;
+  padding: 25px 30px;
+  border-radius: 30px;
+}
+
+.dc3 {
+  background-color: #EAF2F5;
+  padding: 60px 90px;
+  border-radius: 30px;
+  width: 600px;
+}
+
+.dc4 {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1150px;
+  margin: auto;
+  gap: 24px;
+}
+
+.dc5 {
+  flex-direction: row-reverse;
+}
+
+.img7 {
+  padding: 40px 60px;
+}
+
 
 
 
@@ -592,5 +621,33 @@ body {
     width: 100%;
     color: white;
     border-radius: 50px;
+  }
+  .dc4 {
+    width: 92%;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .dc5 {
+    flex-direction: column;
+  }
+
+  .img6 {
+    width: auto;
+    max-width: 100%;
+    padding: 24px 30px;
+    margin-bottom: 0;
+  }
+
+  .img7 {
+    width: auto;
+    max-width: 100%;
+    padding: 28px 30px;
+    margin-bottom: 0;
+  }
+
+  .dc3 {
+    width: auto;
+    padding: 28px 22px;
   }
 }
